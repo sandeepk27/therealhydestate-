@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>therealhydestate — Hyderabad Real Estate Advisory, Mandates & Curated Spaces</title>
+  <meta name="description" content="therealhydestate partners with Hyderabad real estate developers, landowners, and investors for project mandates, curated luxury residences, commercial yields, and HMDA plots." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Subtle Editorial Typography (Clash Display + General Sans via Fontshare) -->
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600&display=swap" rel="stylesheet" />
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- =====================================================================
+       Architectural Logo Entrance Flow
+       ===================================================================== -->
+  <div class="intro-curtain" id="introCurtain" aria-label="therealhydestate welcome animation">
+    <div class="intro-grid-lines" aria-hidden="true"></div>
+
+    <div class="intro-stage" id="introStage">
+      <div class="intro-lockup" role="img" aria-label="therealhydestate logo">
+        <svg class="intro-emblem-svg" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+          <rect class="draw-stroke draw-frame" pathLength="1" x="1.5" y="1.5" width="53" height="53" rx="13" stroke="#F7F4EE" stroke-opacity="0.28" stroke-width="1.25" />
+          <path class="draw-stroke draw-left" pathLength="1" d="M13 43V22L16 17L19 22V43" stroke="#F7F4EE" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+          <path class="draw-stroke draw-right" pathLength="1" d="M37 43V22L40 17L43 22V43" stroke="#F7F4EE" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+          <path class="draw-stroke draw-center" pathLength="1" d="M23 43V19L28 13L33 19V43" stroke="#F7F4EE" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+          <path class="draw-stroke draw-arch" pathLength="1" d="M16 33C19.5 26.5 23.5 24 28 24C32.5 24 36.5 26.5 40 33" stroke="#DCBC95" stroke-width="2" stroke-linecap="round" />
+          <path class="draw-stroke draw-ground" pathLength="1" d="M10 43H46" stroke="#F7F4EE" stroke-width="1.5" stroke-linecap="round" />
+          <circle class="intro-pin-dot" cx="28" cy="9.5" r="2.2" fill="#DCBC95" />
+        </svg>
+
+        <div class="intro-wordmark-group">
+          <div class="intro-wordmark">
+            <span class="wm-muted">thereal</span><span class="wm-accent">hyd<span class="wm-underline"></span></span><span class="wm-solid">estate</span>
+          </div>
+          <div class="intro-tagline">Hyderabad Real Estate</div>
+        </div>
+      </div>
+
+      <div class="intro-progress-track" aria-hidden="true">
+        <div class="intro-progress-bar"></div>
+      </div>
+    </div>
+
+    <button type="button" class="intro-skip-btn" id="introSkipBtn">Skip</button>
+  </div>
+
+  <!-- =====================================================================
+       Sticky Subtle Navigation
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="therealhydestate home">
+        <svg class="brand-emblem" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="53" height="53" rx="13" stroke="currentColor" stroke-opacity="0.16" stroke-width="1.35"/>
+          <path d="M13 43V22L16 17L19 22V43" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M37 43V22L40 17L43 22V43" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M23 43V19L28 13L33 19V43" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="emblem-arch" d="M16 33C19.5 26.5 23.5 24 28 24C32.5 24 36.5 26.5 40 33" stroke="#9A7B56" stroke-width="2.1" stroke-linecap="round"/>
+          <path d="M10 43H46" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"/>
+          <circle class="emblem-dot" cx="28" cy="9.5" r="2.1" fill="#9A7B56"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name"><span class="wm-muted">thereal</span><span class="wm-accent">hyd<span class="wm-underline"></span></span><span class="wm-solid">estate</span></span>
+          <span class="brand-sub">Hyderabad Real Estate</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#estimator">ROI Model</a>
+        <a href="#faq">FAQ</a>
+        <a href="#visit">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://www.instagram.com/therealhydestate/" target="_blank" rel="noopener" class="social-pill social-ig" aria-label="Instagram" title="Instagram @therealhydestate">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="https://wa.me/919000000000?text=Hi%20therealhydestate%2C%20I%20would%20like%20to%20discuss%20a%20real%20estate%20project." target="_blank" rel="noopener" class="social-pill social-wa" aria-label="WhatsApp" title="Chat on WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#estimator">ROI Model</a>
+        <a href="#faq">FAQ</a>
+        <a href="#visit">Contact</a>
+      </nav>
+      <a href="#visit" class="btn btn-primary" style="width: 100%;">Book a Private Visit</a>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       Hero Section
+       ===================================================================== -->
+  <main id="top">
+    <section class="hero">
+      <div class="hero-social-rail" aria-label="Social links">
+        <a href="https://wa.me/919000000000?text=Hi%20therealhydestate%2C%20let%E2%80%99s%20connect%20about%20a%20Hyderabad%20project." target="_blank" rel="noopener" class="social-pill social-wa" title="WhatsApp Direct" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/therealhydestate/" target="_blank" rel="noopener" class="social-pill social-ig" title="Instagram @therealhydestate" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">Hyderabad Real Estate Advisory</span>
+          <h1 class="hero-title">
+            Thoughtful spaces across <span>Hyderabad.</span>
+          </h1>
+          <p class="hero-subtitle">
+            We work alongside Hyderabad builders, landowners, and buyers to position real estate projects clearly and connect serious investors with vetted developments.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#visit" class="btn btn-outline">Partner With Us</a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <span class="hero-meta-item"><span class="hero-meta-dot"></span> RERA-Aligned Advisory</span>
+            <span class="hero-meta-item"><span class="hero-meta-dot"></span> Financial District, Kokapet &amp; Shamshabad</span>
+            <span class="hero-meta-item"><span class="hero-meta-dot"></span> Project Mandates &amp; Sales</span>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <div class="hero-image-frame">
+            <img src="assets/images/hero-residence.jpg" alt="Contemporary Hyderabad courtyard residence at golden hour" />
+          </div>
+          <div class="hero-floating-card">
+            <div class="hero-floating-label">Active Corridors</div>
+            <div class="hero-floating-value">West &amp; South Hyderabad</div>
+            <div class="hero-floating-sub">Commercial Yields · Boutique Villas · HMDA Plots</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Metrics Philosophy Band (LivingSpace aesthetic + Pitch Credibility)
+         =================================================================== -->
+    <section class="metrics-band">
+      <div class="container metrics-grid reveal">
+        <div class="metric-item">
+          <div class="metric-number">Since 2018</div>
+          <div class="metric-label">Dedicated Hyderabad real estate advisory &amp; project sales</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-number">650+</div>
+          <div class="metric-label">Families, NRI buyers, and private investors advised</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-number">12+</div>
+          <div class="metric-label">Active growth corridors from Kokapet to Shamshabad</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-number">End-to-End</div>
+          <div class="metric-label">Positioning, digital lead generation, and site-visit closures</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         About Us Section
+         =================================================================== -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-image-wrap">
+            <img src="assets/images/project-villa.jpg" alt="Sunlit Hyderabad courtyard villa interior" loading="eager" />
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="eyebrow">About Us</span>
+          <h2 class="section-title">Built for Hyderabad builders and buyers.</h2>
+          <p class="section-lead">
+            <strong>therealhydestate</strong> helps well-built developments stand out and sell faster without loud sales clutter. From project positioning and targeted buyer outreach to private site visits, we stay involved from launch day to handover.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-box">
+              <h4>For Builders &amp; Landowners</h4>
+              <p>Exclusive or shared sales mandates, digital buyer campaigns, and organized site-visit management.</p>
+            </div>
+            <div class="pillar-box">
+              <h4>For Buyers &amp; Investors</h4>
+              <p>Verified RERA &amp; link documents, clear yield benchmarks, and curated homes, offices, and plots.</p>
+            </div>
+          </div>
+
+          <a href="#visit" class="btn btn-accent-soft">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Mandates & Advisory Services (6 Core Verticals)
+         =================================================================== -->
+    <section class="section section-surface" id="services">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="eyebrow">What We Do</span>
+            <h2 class="section-title">Mandates &amp; asset verticals.</h2>
+          </div>
+          <p class="section-lead">
+            Structured advisory and full-funnel project marketing tailored to Hyderabad’s fastest-appreciating commercial and residential belts.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M3 9h18M3 15h18"/></svg>
+              </div>
+              <h3>Commercial Property</h3>
+              <p>Grade-A office floorplates, pre-leased commercial units, and business park investments structured for steady institutional-grade rental yields.</p>
+            </div>
+            <div class="service-corridors">Financial District · HITEC City · Shamshabad</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+              </div>
+              <h3>Residential &amp; Villas</h3>
+              <p>Low-density sky residences and gated courtyard villas curated for end-users and NRI buyers prioritizing design, light, and neighborhood longevity.</p>
+            </div>
+            <div class="service-corridors">Kokapet · Narsingi · Kondapur · Nallagandla</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+              </div>
+              <h3>HMDA &amp; DTCP Open Plots</h3>
+              <p>Clear-title plotted developments along infrastructure corridors with vetted layouts, underground utilities, and strong land-appreciation horizons.</p>
+            </div>
+            <div class="service-corridors">Shankarpally · Srisailam Hwy · Mumbai Hwy</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M2 20h20M4 20V8l8-4 8 4v12M9 20v-5h6v5"/></svg>
+              </div>
+              <h3>Suites &amp; Serviced Spaces</h3>
+              <p>Turnkey executive suites and managed studio apartments designed for corporate leasing and passive monthly cashflow near IT hubs.</p>
+            </div>
+            <div class="service-corridors">Gachibowli · Madhapur · Nanakramguda</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 22v-9"/><path d="M12 13C7 13 4 9.5 4 5c4.5 0 8 3 8 8z"/><path d="M12 13c5 0 8-3.5 8-8-4.5 0-8 3-8 8z"/></svg>
+              </div>
+              <h3>Managed Farmlands</h3>
+              <p>Weekend retreat estates with native plantations, stone pavilions, and professional stewardship on Hyderabad’s scenic perimeter.</p>
+            </div>
+            <div class="service-corridors">Chevella · Moinabad · Yadagirigutta Belt</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+              </div>
+              <h3>Project Marketing &amp; Mandates</h3>
+              <p>End-to-end developer launch engine: positioning, architectural storytelling, targeted Instagram &amp; Meta lead generation, and closing desk.</p>
+            </div>
+            <div class="service-corridors">Turnkey Sales Velocity for Builders</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Filterable Featured Projects (LivingSpace Cards + Modal Details)
+         =================================================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="eyebrow">Curated Portfolio</span>
+            <h2 class="section-title">Exceptional spaces, chosen for value.</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-tab" data-filter="Commercial" role="tab">Commercial</button>
+            <button class="filter-tab" data-filter="Residential" role="tab">Residential</button>
+            <button class="filter-tab" data-filter="Open Plots" role="tab">Open Plots</button>
+            <button class="filter-tab" data-filter="Serviced Suites" role="tab">Serviced Suites</button>
+            <button class="filter-tab" data-filter="Farmland" role="tab">Farmland</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Populated dynamically from app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Interactive Yield & Mandate Projection Estimator
+         =================================================================== -->
+    <section class="section section-surface" id="estimator">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="eyebrow">Capital Clarity</span>
+            <h2 class="section-title">Interactive yield &amp; appreciation model.</h2>
+          </div>
+          <p class="section-lead">
+            A calm, transparent projection tool we share with developers and investor cohorts during mandate briefings.
+          </p>
+        </div>
+
+        <div class="estimator-card reveal">
+          <div class="estimator-controls">
+            <div class="control-group">
+              <label>Asset Strategy</label>
+              <div class="filter-tabs" id="assetTypePills">
+                <button type="button" class="filter-tab is-active" data-yield="0.085" data-app="0.09" data-label="Commercial &amp; Suites">Commercial &amp; Suites</button>
+                <button type="button" class="filter-tab" data-yield="0.038" data-app="0.115" data-label="Luxury Residential">Luxury Residential</button>
+                <button type="button" class="filter-tab" data-yield="0.0" data-app="0.145" data-label="HMDA Plots / Land">HMDA Plots / Land</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label for="capitalRange">
+                Capital Allocation
+                <span class="control-val" id="capitalVal">₹75 Lakhs</span>
+              </label>
+              <input id="capitalRange" class="range-slider" type="range" min="35" max="500" step="5" value="75" />
+            </div>
+
+            <div class="control-group">
+              <label for="horizonRange">
+                Holding Horizon
+                <span class="control-val" id="horizonVal">5 Years</span>
+              </label>
+              <input id="horizonRange" class="range-slider" type="range" min="3" max="10" step="1" value="5" />
+            </div>
+          </div>
+
+          <div class="estimator-output">
+            <span class="eyebrow">Projected Outcome</span>
+            <div class="output-main" id="projectedTotal">₹1.48 Cr</div>
+            <div class="output-sub" id="projectedNote">Estimated blended asset + rental value over 5 years</div>
+
+            <div class="output-breakdown">
+              <div>
+                <span>Est. Annual Lease Yield</span>
+                <strong id="annualYieldVal">₹6.38 L / yr</strong>
+              </div>
+              <div>
+                <span>Est. Capital Growth</span>
+                <strong id="capitalGrowthVal">+₹40.4 L</strong>
+              </div>
+            </div>
+
+            <a id="shareProjectionBtn" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp" style="width: 100%;">
+              Share Projection via WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Property Specialists Carousel (LivingSpace signature component)
+         =================================================================== -->
+    <section class="section" id="specialists">
+      <div class="container">
+        <div class="carousel-header reveal">
+          <div>
+            <span class="eyebrow">Advisory Desk</span>
+            <h2 class="section-title">Meet the specialists behind the mandate.</h2>
+          </div>
+
+          <div class="carousel-controls">
+            <button class="circle-nav-btn" id="prevSpecialist" aria-label="Previous specialist">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button class="circle-nav-btn" id="nextSpecialist" aria-label="Next specialist">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="specialists-track reveal" id="specialistsTrack">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Client & Developer Perspectives (Testimonial Switcher)
+         =================================================================== -->
+    <section class="section section-surface">
+      <div class="container">
+        <div class="testimonial-box reveal">
+          <div>
+            <span class="eyebrow">Partner Perspectives</span>
+            <div class="stars-row" aria-label="5 out of 5 stars" style="display:flex; margin-top:16px;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <blockquote class="testimonial-quote" id="testimonialQuote">
+              “therealhydestate brought a calm, focused approach to our Kokapet launch. Their digital presentation brought more genuine site visits in six weeks than traditional brokers did in months.”
+            </blockquote>
+            <div class="testimonial-author" id="testimonialAuthor">Vikramaditya Rao</div>
+            <div class="testimonial-meta" id="testimonialMeta">Managing Director, Boutique Residences · Kokapet</div>
+          </div>
+
+          <div class="testimonial-side">
+            <p style="margin:0; font-size:0.92rem; color:var(--ink-secondary);">
+              Loved by Hyderabad builders awarding project mandates and investors seeking clarity without sales noise.
+            </p>
+            <div class="carousel-controls">
+              <button class="circle-nav-btn" id="prevReview" aria-label="Previous review">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              </button>
+              <button class="circle-nav-btn" id="nextReview" aria-label="Next review">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Frequently Asked Questions (Accordion)
+         =================================================================== -->
+    <section class="section" id="faq">
+      <div class="container faq-grid">
+        <div class="reveal">
+          <span class="eyebrow">Frequently Asked</span>
+          <h2 class="section-title">A little clarity before we partner.</h2>
+          <p class="section-lead">
+            Whether you are a Hyderabad developer evaluating a sales mandate or an investor comparing asset classes, here is how we work.
+          </p>
+        </div>
+
+        <div class="faq-list reveal" id="faqList">
+          <div class="faq-item is-open">
+            <button class="faq-trigger" aria-expanded="true">
+              How does therealhydestate partner with real estate developers?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              We operate on structured project mandates or co-exclusive marketing partnerships. Our team handles brand positioning, landing architecture, targeted Instagram/Meta/YouTube demand generation, lead qualification, and dedicated site-visit closures.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              Which Hyderabad growth corridors do you focus on?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              Our primary focus covers West Hyderabad (Financial District, Kokapet, Narsingi, Gachibowli, Kondapur, Madhapur), South Corridor (Shamshabad Airport Belt, Srisailam Highway), and high-growth plotted belts along Shankarpally and Mumbai Highway.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              Can we run a pilot campaign before signing a full project mandate?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              Yes. For qualifying RERA-registered projects, we offer a 30-day sprint to demonstrate lead quality, cost-per-site-visit benchmarks, and conversion velocity before scaling into a longer mandate.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              How do investors or NRI buyers arrange a private site visit?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              Simply choose a project below or select your preferred date in the consultation form. A dedicated advisor shares the RERA dossier, floor plans, and yield sheet ahead of an unhurried private walkthrough.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Private Visit & Developer Mandate Booking Panel
+         =================================================================== -->
+    <section class="section section-surface" id="visit">
+      <div class="container booking-grid">
+        <div class="reveal">
+          <span class="eyebrow">Private Consultation</span>
+          <h2 class="section-title">Arrange a private visit or mandate inquiry.</h2>
+          <p class="section-lead">
+            Have a residential, commercial, or plotted project in Hyderabad ready for faster absorption — or looking to allocate capital? Let’s talk directly.
+          </p>
+
+          <div class="contact-cards">
+            <a href="https://wa.me/919000000000?text=Hi%20therealhydestate%2C%20I%20would%20like%20to%20discuss%20a%20project%20or%20book%20a%20visit." target="_blank" rel="noopener" class="contact-mini-card">
+              <div class="contact-mini-left">
+                <span class="social-pill social-wa" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                </span>
+                <div>
+                  <div class="contact-mini-label">WhatsApp Direct</div>
+                  <div class="contact-mini-val">+91 90000 00000 · Instant Desk</div>
+                </div>
+              </div>
+              <span>→</span>
+            </a>
+
+            <a href="https://www.instagram.com/therealhydestate/" target="_blank" rel="noopener" class="contact-mini-card">
+              <div class="contact-mini-left">
+                <span class="social-pill social-ig" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </span>
+                <div>
+                  <div class="contact-mini-label">Instagram</div>
+                  <div class="contact-mini-val">@therealhydestate</div>
+                </div>
+              </div>
+              <span>→</span>
+            </a>
+
+            <div class="contact-mini-card">
+              <div class="contact-mini-left">
+                <span class="social-pill" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <div class="contact-mini-label">Advisory Studio</div>
+                  <div class="contact-mini-val">Financial District, Gachibowli, Hyderabad 500032</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-form-card reveal">
+          <form id="visitForm">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="fullName">Full Name</label>
+                <input id="fullName" type="text" placeholder="Enter your name" required />
+              </div>
+
+              <div class="form-field">
+                <label for="phoneInput">Phone / WhatsApp</label>
+                <input id="phoneInput" type="tel" placeholder="+91 98xxx xxxxx" required />
+              </div>
+
+              <div class="form-field">
+                <label for="emailInput">Email Address</label>
+                <input id="emailInput" type="email" placeholder="you@company.com" required />
+              </div>
+
+              <div class="form-field">
+                <label for="visitDate">Preferred Date</label>
+                <input id="visitDate" type="date" required />
+              </div>
+
+              <div class="form-field full">
+                <label for="inquirySelect">Select Project or Partnership Type</label>
+                <select id="inquirySelect">
+                  <option value="Developer / Builder — Project Mandate">Developer / Builder — Project Mandate</option>
+                  <option value="Deccan Business Tower">Deccan Business Tower — Financial District</option>
+                  <option value="The Courtyard Residences">The Courtyard Residences — Kokapet</option>
+                  <option value="Veranda Executive Suites">Veranda Executive Suites — Gachibowli</option>
+                  <option value="Sovereign Avenue Plots">Sovereign Avenue Plots — Shankarpally</option>
+                  <option value="Aero Gateway Commercial">Aero Gateway Commercial — Shamshabad</option>
+                  <option value="Stone Grove Farmland">Stone Grove Farmland — Chevella</option>
+                </select>
+              </div>
+
+              <div class="form-field full">
+                <label for="notesInput">Brief Note (Optional)</label>
+                <textarea id="notesInput" rows="3" placeholder="Tell us about your project inventory, unit count, or investment criteria..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Confirm Consultation Request</button>
+              <button type="button" id="sendWhatsAppForm" class="btn btn-whatsapp">
+                Send via WhatsApp
+              </button>
+            </div>
+
+            <div class="form-feedback" id="formFeedback" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       Dark Architectural Footer
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand-lockup brand-lockup-dark" aria-label="therealhydestate">
+            <svg class="brand-emblem" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+              <rect x="1.5" y="1.5" width="53" height="53" rx="13" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.35"/>
+              <path d="M13 43V22L16 17L19 22V43" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M37 43V22L40 17L43 22V43" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M23 43V19L28 13L33 19V43" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              <path class="emblem-arch" d="M16 33C19.5 26.5 23.5 24 28 24C32.5 24 36.5 26.5 40 33" stroke="#DCBC95" stroke-width="2.1" stroke-linecap="round"/>
+              <path d="M10 43H46" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"/>
+              <circle class="emblem-dot" cx="28" cy="9.5" r="2.1" fill="#DCBC95"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name"><span class="wm-muted">thereal</span><span class="wm-accent">hyd<span class="wm-underline"></span></span><span class="wm-solid">estate</span></span>
+              <span class="brand-sub">Hyderabad Real Estate</span>
+            </span>
+          </a>
+          <p>
+            Boutique real estate advisory &amp; project mandates serving Hyderabad builders, landowners, and investors.
+          </p>
+          <div class="footer-socials">
+            <a href="https://wa.me/919000000000" target="_blank" rel="noopener" class="footer-social-btn footer-wa" aria-label="WhatsApp">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              WhatsApp
+            </a>
+            <a href="https://www.instagram.com/therealhydestate/" target="_blank" rel="noopener" class="footer-social-btn footer-ig" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Mandate Services</a></li>
+            <li><a href="#projects">Curated Projects</a></li>
+            <li><a href="#estimator">ROI Estimator</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Corridors</h4>
+          <ul>
+            <li>Financial District</li>
+            <li>Kokapet &amp; Narsingi</li>
+            <li>Shamshabad Belt</li>
+            <li>Shankarpally &amp; Chevella</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+919000000000">+91 90000 00000</a></li>
+            <li><a href="mailto:hello@therealhydestate.com">hello@therealhydestate.com</a></li>
+            <li>ISB Road, Financial District, Hyderabad — 500032</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 therealhydestate. All rights reserved.</span>
+        <span>Crafted for Hyderabad real estate mandates &amp; advisory.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       Project Mandate Detail Modal
+       ===================================================================== -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal-cover">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <span class="eyebrow" id="modalCategory">Commercial</span>
+        <h3 class="section-title" id="modalTitle" style="font-size:clamp(1.6rem, 2.8vw, 2.2rem);">Project Name</h3>
+        <p id="modalLocation" style="color:var(--accent); font-size:0.88rem; margin:6px 0 14px;"></p>
+        <p id="modalDesc" style="color:var(--ink-secondary); margin:0;"></p>
+
+        <div class="modal-metrics" id="modalMetrics"></div>
+        <div class="modal-highlights" id="modalHighlights"></div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <a id="modalWhatsappBtn" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp">Request Dossier on WhatsApp</a>
+          <button type="button" id="modalBookBtn" class="btn btn-primary">Schedule Private Visit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       Subtle Floating WhatsApp & Instagram Dock
+       ===================================================================== -->
+  <div class="floating-dock" aria-label="Quick social connect">
+    <a href="https://www.instagram.com/therealhydestate/" target="_blank" rel="noopener" class="dock-btn ig" title="Follow on Instagram" aria-label="Instagram">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      <span class="dock-label">Instagram</span>
+    </a>
+    <a href="https://wa.me/919000000000?text=Hi%20therealhydestate%2C%20I%E2%80%99d%20love%20to%20connect." target="_blank" rel="noopener" class="dock-btn wa" title="Chat on WhatsApp" aria-label="WhatsApp">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span class="dock-label">WhatsApp</span>
+    </a>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

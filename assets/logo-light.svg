@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 68" fill="none">
+  <g transform="translate(4, 6)">
+    <rect x="1.5" y="1.5" width="53" height="53" rx="13" stroke="#F7F4EE" stroke-opacity="0.22" stroke-width="1.25"/>
+    <path d="M13 43V22L16 17L19 22V43" stroke="#F7F4EE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M37 43V22L40 17L43 22V43" stroke="#F7F4EE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M23 43V19L28 13L33 19V43" stroke="#F7F4EE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 33C19.5 26.5 23.5 24 28 24C32.5 24 36.5 26.5 40 33" stroke="#DCBC95" stroke-width="2" stroke-linecap="round"/>
+    <path d="M10 43H46" stroke="#F7F4EE" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="28" cy="9.5" r="2" fill="#DCBC95"/>
+  </g>
+  <text x="72" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="-0.4" fill="#F7F4EE">
+    <tspan font-weight="400" fill="#A8A29E">thereal</tspan><tspan font-weight="700" fill="#DCBC95">hyd</tspan><tspan font-weight="600" fill="#F7F4EE">estate</tspan>
+  </text>
+  <line x1="145" y1="43" x2="188" y2="43" stroke="#DCBC95" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="73" y="55" font-family="Arial, Helvetica, sans-serif" font-size="8.2" letter-spacing="2.4" fill="#A8A29E">HYDERABAD REAL ESTATE</text>
+</svg>
