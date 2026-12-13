@@ -1743,6 +1743,30 @@ button, input, select, textarea {
   color: var(--ink-on-dark-muted);
 }
 
+.footer-credit {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.footer-made {
+  font-family: "Caveat", "Segoe Script", "Bradley Hand", cursive;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--ink-on-dark-muted);
+}
+
+.studio-signature {
+  font-family: "Caveat", "Segoe Script", "Bradley Hand", cursive;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--accent-light);
+  letter-spacing: 0.01em;
+}
+
 /* ==========================================================================
    Project Detail Modal
    ========================================================================== */
