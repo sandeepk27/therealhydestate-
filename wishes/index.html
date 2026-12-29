@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027 - therealhydestate | Hyderabad Real Estate Advisory</title>
+  <meta name="description" content="Happy New Year 2027 from therealhydestate. Explore curated luxury residences, commercial yields, HMDA plots, and project mandates across Hyderabad." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+
+  <!-- Architectural Designer Typography: Syne + DM Sans + Cormorant Garamond + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Syne:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <canvas id="cosmosCanvas" aria-hidden="true"></canvas>
+
+  <!-- Architectural Block-by-Block House Construction Preloader -->
+  <div class="preloader" id="preloader" aria-label="Constructing 2027">
+    <div class="preloader-door left"></div>
+    <div class="preloader-door right"></div>
+    <div class="preloader-blueprint" aria-hidden="true"></div>
+    <div class="preloader-core">
+      <div class="builder-stage" aria-hidden="true">
+        <div class="b-piece b-foundation"></div>
+        <div class="b-piece b-wall-left"></div>
+        <div class="b-piece b-wall-right"></div>
+        <div class="b-piece b-core"></div>
+        <div class="b-piece b-window"></div>
+        <div class="b-piece b-beam"></div>
+        <div class="b-piece b-roof-left"></div>
+        <div class="b-piece b-roof-right"></div>
+        <div class="b-piece b-tower-top"></div>
+        <div class="b-piece b-pin"></div>
+      </div>
+      <div class="midnight-kicker" id="midnightKicker">FOUNDATION</div>
+      <div class="builder-year" id="midnightCount">2027</div>
+      <div class="midnight-sub" id="midnightSub">Constructing your next chapter</div>
+      <div class="builder-bar"><span id="builderFill"></span></div>
+    </div>
+  </div>
+
+  <!-- Floating Glass Navbar (Year only + Theme + Sound + WhatsApp only + Inquire) -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a href="#top" class="nav-brand" aria-label="2027">
+        <span class="nav-year">2027</span>
+      </a>
+      <div class="nav-links">
+        <a href="#spaces">3D Showcase</a>
+        <a href="#corridors">Corridors</a>
+        <a href="#wishbook">Wishbook</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button type="button" class="nav-icon-btn" id="themeToggle" title="Toggle Theme" aria-label="Toggle Light/Dark theme" aria-pressed="false">
+          <svg class="theme-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+        </button>
+        <button type="button" class="nav-icon-btn" id="soundToggle" title="Toggle Firework Sound" aria-label="Toggle firework sound" aria-pressed="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+          </svg>
+        </button>
+        <a href="https://wa.me/919000000000?text=Hi%20therealhydestate!%20Happy%20New%20Year%202027.%20I%27d%20love%20more%20details%20about%20Hyderabad%20projects." target="_blank" rel="noopener noreferrer" class="nav-icon-btn nav-icon-wa" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+        </a>
+        <a href="#contact" class="nav-cta">Inquire</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO: 3D Architectural Greeting & Showcase -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div>
+          <a href="https://sandeepk27.github.io/therealhydestate-/" target="_blank" rel="noopener noreferrer" class="brand-pill reveal">
+            <img src="../assets/favicon.svg" alt="therealhydestate logo" />
+            <strong>therealhydestate</strong>
+            <span>Hyderabad ↗</span>
+          </a>
+
+          <div class="hero-meta reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span id="countdownStatus">Countdown to 2027</span>
+            <span><strong id="cdDays">00</strong>d <strong id="cdHours">00</strong>h <strong id="cdMins">00</strong>m <strong id="cdSecs">00</strong>s</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Happy New Year<br />
+            <span class="serif-italic">2027</span><br />
+            New Skylines Ahead.
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            Wishing our developers, landowners, families, and investors a landmark year ahead.
+            May every vision you build in 2027 rise higher - and along with <strong>therealhydestate</strong>,
+            may your real estate journey across Hyderabad be sharper, clearer, and more rewarding.
+          </p>
+
+          <div class="hero-actions reveal">
+            <button type="button" class="btn btn-primary" id="celebrateBtn">Celebrate 2027</button>
+            <a href="#spaces" class="btn btn-ghost">Explore ↗</a>
+            <a href="https://wa.me/919000000000?text=Hi%20therealhydestate!%20Happy%20New%20Year%202027.%20I%27d%20love%20to%20connect." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Us</a>
+          </div>
+
+          <div class="slot-pill reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Limited mandate &amp; advisory slots each month</span>
+          </div>
+        </div>
+
+        <!-- 3D Tilt Architectural Glass Card -->
+        <div class="hero-3d-wrap reveal">
+          <div class="card-3d" data-tilt="10">
+            <div class="card-3d-inner">
+              <img src="../assets/images/hero-residence.jpg" alt="Contemporary Hyderabad luxury residence at golden hour" />
+              <div class="card-3d-glare"></div>
+            </div>
+            <div class="card-3d-float float-top">
+              <span>SINCE 2018</span>
+              <strong>650+ Advised</strong>
+            </div>
+            <div class="card-3d-float float-bottom">
+              <span>ACTIVE CORRIDORS</span>
+              <h3>West &amp; South Hyderabad</h3>
+              <p>Kokapet · Financial District · Shamshabad</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Credibility Metrics Band -->
+    <section class="metrics-band">
+      <div class="container metrics-grid reveal">
+        <div class="metric-box">
+          <strong>Since 2018</strong>
+          <span>Hyderabad advisory &amp; project sales</span>
+        </div>
+        <div class="metric-box">
+          <strong>650+</strong>
+          <span>Families, NRIs &amp; private investors</span>
+        </div>
+        <div class="metric-box">
+          <strong>12+</strong>
+          <span>Active high-growth corridors</span>
+        </div>
+        <div class="metric-box">
+          <strong>RERA-Aligned</strong>
+          <span>Transparent developer mandates</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 3D Spatial Property Deck -->
+    <section class="section" id="spaces">
+      <div class="container">
+        <div class="deck-head reveal">
+          <div>
+            <span class="section-tag">01 - Interactive 3D Showcase</span>
+            <h2 class="section-title">Curated spaces for <span class="serif-italic">2027</span>.</h2>
+            <p class="lead-copy">Explore our four signature Hyderabad asset classes in 3D perspective. Click any card or reach out directly on WhatsApp for private dossiers.</p>
+          </div>
+          <div class="deck-controls">
+            <button type="button" class="deck-arrow" id="deckPrev" aria-label="Previous space">←</button>
+            <button type="button" class="deck-arrow" id="deckNext" aria-label="Next space">→</button>
+          </div>
+        </div>
+
+        <div class="deck-layout reveal">
+          <div class="deck-stage" id="deckStage"></div>
+          <div class="deck-info">
+            <span class="section-tag" id="deckInfoTag">Luxury Residences</span>
+            <h3 id="deckInfoTitle">Courtyard Villas</h3>
+            <div class="deck-corridor" id="deckInfoCorridor">Kokapet &amp; Narsingi</div>
+            <p id="deckInfoDesc">Low-density architectural villas crafted for discerning families and NRI buyers.</p>
+            <a href="#" id="deckWaLink" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">Request Private Details on WhatsApp ↗</a>
+            <div class="deck-dots" id="deckDots"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D Tilt Growth Corridors -->
+    <section class="section" id="corridors">
+      <div class="container">
+        <span class="section-tag">02 - Active Growth Belts</span>
+        <h2 class="section-title">Where <span class="serif-italic">Hyderabad</span> rises next.</h2>
+        <p class="lead-copy">Strategic positioning across residential, commercial, and plotted investment corridors backed by infrastructure momentum.</p>
+
+        <div class="corridor-grid reveal">
+          <div class="corridor-card" data-tilt="8">
+            <div class="corridor-num">01</div>
+            <h3>Financial District &amp; Kokapet</h3>
+            <p>Flagship skyline towers, luxury courtyard villas, and Grade-A office appreciation along the ORR.</p>
+          </div>
+          <div class="corridor-card" data-tilt="8">
+            <div class="corridor-num">02</div>
+            <h3>Narsingi &amp; Gachibowli</h3>
+            <p>Boutique family residences minutes from leading schools, tech campuses, and dining enclaves.</p>
+          </div>
+          <div class="corridor-card" data-tilt="8">
+            <div class="corridor-num">03</div>
+            <h3>Madhapur &amp; Kondapur</h3>
+            <p>Pre-leased commercial floors and retail spaces delivering steady yields with strong tenant demand.</p>
+          </div>
+          <div class="corridor-card" data-tilt="8">
+            <div class="corridor-num">04</div>
+            <h3>Shamshabad &amp; Shankarpally</h3>
+            <p>HMDA-approved clear-title plots and serene weekend estates along Hyderabad's future growth arcs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 2027 Wishbook -->
+    <section class="section" id="wishbook">
+      <div class="container">
+        <span class="section-tag">03 - 2027 Wishbook</span>
+        <h2 class="section-title">Pin your <span class="serif-italic">dream</span> for 2027.</h2>
+        <p class="lead-copy" style="margin-bottom:34px;">Reflect on 2026 and write down the home, milestone, or investment you want to unlock this year.</p>
+
+        <div class="split-grid reveal">
+          <form class="glass-panel" id="wishForm">
+            <div class="form-group">
+              <label class="field-label" for="wishName">Your Name</label>
+              <input class="input-field" id="wishName" type="text" placeholder="e.g. Rohan" required />
+            </div>
+            <div class="form-group">
+              <label class="field-label" for="wishTag">2027 Focus</label>
+              <select class="input-field" id="wishTag">
+                <option>Dream Home</option>
+                <option>Smart Investment</option>
+                <option>Commercial Yield</option>
+                <option>Project Launch</option>
+                <option>Personal Milestone</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="field-label" for="wishGoal">Your 2027 Wish or Goal</label>
+              <textarea class="input-field" id="wishGoal" rows="3" placeholder="e.g. Closing our first Kokapet villa before December!" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-sm">Pin to Wishbook ✨</button>
+          </form>
+
+          <div class="glass-panel">
+            <span class="section-tag" style="margin-bottom:16px;">Your Saved Wall</span>
+            <div class="wish-wall" id="wishWall"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Mandate Inquiry (WhatsApp Only) -->
+    <section class="section" id="contact">
+      <div class="container split-grid reveal">
+        <div>
+          <span class="section-tag">04 - Private Desk</span>
+          <h2 class="section-title">Let's build your <span class="serif-italic">2027</span> move.</h2>
+          <p class="lead-copy">
+            Whether you're a developer exploring a project mandate or an investor seeking vetted Hyderabad opportunities, connect with us directly on WhatsApp.
+          </p>
+
+          <div class="slot-callout">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span><strong>Limited slots available each month</strong> - we take on a select number of mandates and private advisory clients so every project gets full focus.</span>
+          </div>
+
+          <div class="contact-links">
+            <a href="https://wa.me/919000000000?text=Hi%20therealhydestate!%20Happy%20New%20Year%202027.%20I%27d%20love%20to%20discuss%20a%20property%20or%20mandate." target="_blank" rel="noopener noreferrer" class="contact-row">
+              <div><small>WhatsApp Desk</small><strong>Chat Directly ↗</strong></div>
+            </a>
+            <a href="https://www.instagram.com/therealhydestate/" target="_blank" rel="noopener noreferrer" class="contact-row">
+              <div><small>Instagram</small><strong>@therealhydestate ↗</strong></div>
+            </a>
+            <a href="https://sandeepk27.github.io/therealhydestate-/" target="_blank" rel="noopener noreferrer" class="contact-row">
+              <div><small>Advisory Office</small><strong>Financial District, Gachibowli, Hyderabad ↗</strong></div>
+            </a>
+          </div>
+        </div>
+
+        <form class="glass-panel" id="inquiryForm">
+          <span class="section-tag" style="margin-bottom:16px;">Quick Inquiry</span>
+          <div class="form-group">
+            <label class="field-label" for="inqName">Full Name</label>
+            <input class="input-field" id="inqName" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label class="field-label" for="inqInterest">I'm Looking For</label>
+            <select class="input-field" id="inqInterest">
+              <option>Developer Project Mandate</option>
+              <option>Luxury Residence / Villa</option>
+              <option>Commercial Yield Asset</option>
+              <option>HMDA Plot / Weekend Estate</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="field-label" for="inqCorridor">Preferred Corridor</label>
+            <select class="input-field" id="inqCorridor">
+              <option>Financial District / Kokapet</option>
+              <option>Narsingi / Gachibowli</option>
+              <option>Madhapur / Kondapur</option>
+              <option>Shamshabad / Shankarpally</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="field-label" for="inqNote">Brief Requirement (Optional)</label>
+            <textarea class="input-field" id="inqNote" rows="2" placeholder="Timeline, budget range, or project size..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-wa" style="width:100%;">Send on WhatsApp ↗</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Icon-Only Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="../assets/favicon.svg" alt="therealhydestate" />
+        <div>
+          <strong>therealhydestate</strong>
+          <span>Happy New Year 2027</span>
+        </div>
+      </div>
+      <div class="footer-icons">
+        <a href="https://wa.me/919000000000" target="_blank" rel="noopener noreferrer" class="footer-icon-btn footer-icon-wa" title="WhatsApp" aria-label="WhatsApp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/therealhydestate/" target="_blank" rel="noopener noreferrer" class="footer-icon-btn footer-icon-ig" title="@therealhydestate" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://sandeepk27.github.io/therealhydestate-/" target="_blank" rel="noopener noreferrer" class="footer-icon-btn" title="Visit Website" aria-label="Website">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Dock -->
+  <div class="quick-dock">
+    <a href="https://wa.me/919000000000?text=Hi%20therealhydestate!%20Happy%20New%20Year%202027." target="_blank" rel="noopener noreferrer" class="dock-btn" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
